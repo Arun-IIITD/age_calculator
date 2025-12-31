@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A basic HTML structure example">
+    <link rel="stylesheet" href="./style.css">
+    <title>AGE CALCULATOR</title>
+</head>
+
+<body>
+
+    <div class="content">
+        <div class="input">
+
+            <div class="input-field">
+                <label for="dayIn">DAY</label>
+                <input type="text" id="dayIn" placeholder="DD" />
+                <span class="error" id="dayError"></span>
+            </div>
+
+            <div class="input-field">
+                <label for="monthIn">MONTH</label> 
+                <input type="text" id="monthIn" placeholder="MM" />
+                <span class="error" id="monthError"></span>
+            </div>
+
+            <div class="input-box">
+                <label for="Year">YEAR</label>
+                <input type="text" id="yearIn" placeholder="YYYY" />
+                <span class="error" id="yearError"></span>
+            </div>
+
+            <button id="calculateBtn">Calculate</button>
+
+        </div>
+
+        <div class="output">
+
+            <h2><span id="yearOut">--</span> Years</h2>
+  <h2><span id="monthOut">--</span> Months</h2>
+  <h2><span id="dayOut">--</span> Days</h2>
+    
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
